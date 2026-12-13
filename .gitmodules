@@ -1,0 +1,16 @@
+[submodule "third_party/linux_mainline"]
+	path = third_party/linux_mainline
+	url = https://github.com/gregkh/linux.git
+	shallow = true
+[submodule "third_party/uboot-mainline"]
+	path = third_party/uboot-mainline
+	url = https://github.com/u-boot/u-boot.git
+	shallow = true
+[submodule "third_party/buildroot"]
+	path = third_party/buildroot
+	url = https://github.com/buildroot/buildroot.git
+	shallow = true
+[submodule "third_party/wireless-regdb"]
+	path = third_party/wireless-regdb
+	url = https://github.com/sforshee/wireless-regdb.git
+	shallow = true

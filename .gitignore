@@ -1,0 +1,15 @@
+/archive/
+*.img
+*.iso
+*.o
+*.ko
+*.mod
+*.mod.c
+*.cmd
+modules.order
+Module.symvers
+
+/out/
+/.cache/
+/compile_commands.json
+/arm-gnu-toolchain-*.tar.xz

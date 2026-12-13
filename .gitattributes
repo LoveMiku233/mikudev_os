@@ -1,0 +1,2 @@
+# Preserve context lines in upstream patches verbatim.
+*.patch -whitespace -text

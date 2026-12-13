@@ -1,0 +1,26 @@
+{
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "clangd.arguments": [
+        "--background-index",
+        "--header-insertion=never"
+    ],
+    "files.associations": {
+        "*.h": "c",
+        "*.dtsi": "dts"
+    },
+    "files.exclude": {
+        "archive": true,
+        ".cache": true
+    },
+    "files.watcherExclude": {
+        "**/out*/**": true,
+        "**/third_party/**": true,
+        "**/archive/**": true
+    },
+    "search.exclude": {
+        "**/out*/**": true,
+        "**/third_party/**": true,
+        "compile_commands.json": true,
+        "**/archive/**": true
+    }
+}
